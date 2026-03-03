@@ -52,10 +52,6 @@ main, .color {
     height: 500px;
 }
 
-main {
-    /* border: 1px solid blue; */
-}
-
 .color, .hex {
     width: 100px;
 }
