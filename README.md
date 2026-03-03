@@ -10,4 +10,4 @@ Color picker using api: https://www.thecolorapi.com
 2) In browser, navigate to downloaded file folder and open the index.html file
 
 # Design spec at Figma
-https://www.figma.com/design/Hdgwo69Dym9vVsxbuPbl0h/Mobile-Restaurant-Menu?node-id=0-1&p=f&t=oqFRTq6jxQIuFE2y-0
+https://www.figma.com/design/twasy8Bca4hW7gunLFSLoY/Color-Scheme-Generator?node-id=0-1&p=f&t=GQQlEz3i8GaGmwcz-0
