@@ -1,11 +1,13 @@
 html, body {
     margin: 0;
     padding: 0;
-    border: 1px solid grey;
+    font-family: "Inter", sans-serif;
 }
 
 header, main, footer {
     margin: 0 auto;
+    box-sizing: border-box;
+    border: 1px solid grey;
 }
 
 header {
@@ -14,7 +16,6 @@ header {
     justify-content: space-between;
     margin: 0 auto;
     padding: 32px 12px;
-    box-sizing: border-box;
 }
 
 #seed-color, #color-scheme-mode, button {
@@ -60,6 +61,7 @@ main {
 }
 
 footer {
+    color: #2B283A;
     height: 50px;
     align-items: center;
 }
